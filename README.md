@@ -46,8 +46,10 @@ Outside of code, I train as a competitive **50m freestyle swimmer** with the Sau
 ## Official Credential
 
 <div align="center">
-  <img src="./nasa-cert.png" alt="2026 NASA Space Apps Challenge — Galactic Problem Solver Certificate" width="650" />
-  <p><em>2026 NASA Space Apps Challenge — Galactic Problem Solver (November 14–15, 2026)</em></p>
+  <a href="https://github.com/user-attachments/files/36940683/NASA.Space.Apps.Challenge_Mostafa_Bassieet.pdf">
+    <img src="https://img.shields.io/badge/2026_NASA_Space_Apps_Challenge-View_Certificate_(PDF)-00F0FF?style=for-the-badge&logo=nasa&logoColor=white" alt="View NASA Space Apps Certificate" />
+  </a>
+  <p><em>Galactic Problem Solver — November 14–15, 2026</em></p>
 </div>
 
 ## Reach Out
