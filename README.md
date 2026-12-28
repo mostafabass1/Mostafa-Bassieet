@@ -1,55 +1,77 @@
- <div align="center">
+<div align="center">
+  <img src="mb-logo.jpg" alt="Mostafa Bassieet Logo" width="200" />
+  <h1>Mostafa Bassieet (مصطفى أحمد بسيط)</h1>
+  <p><strong>Full-Stack Developer • Hardware Tinkerer • Aspiring CISO</strong></p>
+  <p>Al-Kharj, Saudi Arabia 🇸🇦</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:087E8B,100:00D4AA&height=190&section=header&text=Mostafa%20Bassieet&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=60&descSize=17" width="100%" />
+  <p>
+    <a href="https://mostafa-bassieet-five.vercel.app">
+      <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-Visit_Site-00F0FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+    </a>
+    <a href="https://github.com/mostafabass1">
+      <img src="https://img.shields.io/badge/GitHub-mostafabass1-0A101C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00D4AA&center=true&vCenter=true&width=600&lines=Building+projects+and+learning+every+day;Exploring+code%2C+systems%2C+and+cybersecurity;Curious+about+what+technology+can+do" />
-
-![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-087E8B?style=for-the-badge)
-![Software & Hardware](https://img.shields.io/badge/Interests-Software%20%26%20Hardware-12304A?style=for-the-badge)
-![Saudi Arabia](https://img.shields.io/badge/Location-Saudi%20Arabia-087E8B?style=for-the-badge)
-
+  <p>
+    <a href="mailto:mostafabasssieet422@gmail.com"><img src="https://img.shields.io/badge/Email-mostafabasssieet422%40gmail.com-00FF9D?style=flat-square&logo=gmail&logoColor=black" alt="Email" /></a>
+    <a href="https://wa.me/966505102325"><img src="https://img.shields.io/badge/WhatsApp-%2B966_50_510_2325-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  </p>
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
+I'm a developer and aspiring **Chief Information Security Officer (CISO)** based in Al-Kharj, Saudi Arabia, working toward **MIT**. I like learning things from the ground up—understanding how the OS, database, API, and hardware actually work together instead of just copying templates.
 
-I'm **Mostafa** (مصطفى أحمد بسيط), a student and tech enthusiast interested in **software development, cybersecurity, and hands-on hardware projects**.
+Outside of code, I train as a competitive **50m freestyle swimmer** with the Saudi Swimming Federation.
 
-I enjoy learning how things work, experimenting with new technologies, and turning ideas into projects.
+---
 
-## 🧪 Featured Projects
+## What I Work With
+**Languages & Web**
+[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
+[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white]
+[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white]
 
-| Project | Description |
-|:--|:--|
-| 🌱 **AgriPulse — Space to Soil** | NASA Space Apps Challenge 2026 project. Galactic Problem Solver; Pitch Presenter and Product Vision & UX Lead. |
-| 🧩 **TypeScript & Prisma Data Engine** | Data-focused project featuring a 3D UI view and System X-Ray flip. |
-| 🛡️ **Bare-Metal Linux Security Lab** | A hands-on Linux and security learning environment. |
-| 📡 **Ultrasonic Telemetry Array** | Arduino Uno + HC-SR04 interactive water-level simulator. |
-| 🐍 **Python Student Grade Tracker** | A Python project for tracking student grades. |
+**Backend, DB & Systems**
+[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white]
+[https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white]
+[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
+[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black]
+[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white]
 
-## ⚙️ Portfolio Highlights
+**Hardware & IoT**
+[https://img.shields.io/badge/Arduino_Uno-00979D?style=flat-square&logo=arduino&logoColor=white]
+[https://img.shields.io/badge/HC--SR04_•_RFID_•_Servos-0A101C?style=flat-square]
 
-- **Cyber-Aquatic Liquid Glass UI** — layered glass styling, cursor-reactive highlights, and an animated Hydro-Cipher canvas.
-- **Interactive terminal** — try `help`, `whoami`, `projects`, `hardware`, `swim`, and `clear`.
-- **Multilingual interface** — English, Arabic (RTL), French, and German.
-- **Quick navigation** — press `Ctrl + K` (or `Cmd + K`).
-- **Live clock** — Al-Kharj local time (AST).
+---
 
-## 🔎 Explore
+## Selected Projects & Experience
+- **AgriPulse – Space to Soil** *(2026 NASA Space Apps Challenge, Riyadh)*
+  Contributed with **Team Dunia Ajial Devs** as **Pitch Presenter, Product Vision & UX Lead** for an agricultural telemetry concept connecting satellite data to soil insights. Earned the **Galactic Problem Solver** credential.
+- **Full-Stack TypeScript & Prisma Data Engine**
+  Built a type-safe REST pipeline connecting a TypeScript/DOM frontend to Express.js middleware, Prisma ORM, and normalized SQL tables.
+- **Bare-Metal Legacy Linux Security Lab**
+  Stripped down a 2011 4GB RAM machine into a lightweight, hardened Linux environment with UFW firewall rules for daily terminal work and networking fundamentals.
+- **Arduino Uno Ultrasonic Telemetry Array**
+  Embedded water-level monitoring setup using an HC-SR04 ultrasonic sensor with multi-stage LED alerts.
+- **Python Student Grade Tracker**
+  Modular Python CLI engine with input validation and weighted GPA calculation (full marks ICT capstone).
 
+---
+
+## Achievement
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mostafabass1)
-
+  <img src="nasa-cert.png" alt="2026 NASA Space Apps Challenge — Galactic Problem Solver" width="600" />
+  <p><em>2026 NASA Space Apps Challenge — Galactic Problem Solver (November 14–15, 2026)</em></p>
 </div>
 
 ---
 
-<div align="center">
-
-<i>Learning by building. Improving with every project. 🚀</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4AA,50:087E8B,100:071A2B&height=90&section=footer" width="100%" />
-
-</div>
+## Reach Out
+- **Portfolio:** [mostafa-bassieet-five.vercel.app](https://mostafa-bassieet-five.vercel.app)
+- **Email:** mostafabasssieet422@gmail.com
+- **Phone / WhatsApp:** +966 50 510 2325
