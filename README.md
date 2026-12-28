@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="./mb-logo.jpg" alt="Mostafa Bassieet Logo" width="220" />
-  <h1>Mostafa Bassieet (مصطفى أحمد بسيط)</h1>
+  <img width="1024" height="853" alt="image" src="https://github.com/user-attachments/assets/f27f048a-e01d-44b7-9737-d34e60ed3999" />
+  <h1>Mostafa Bassieet</h1>
+  <p dir="rtl"><strong>مصطفى أحمد بسيط</strong></p>
   <p><strong>Full-Stack Developer • Hardware Tinkerer • Aspiring CISO</strong></p>
   <p>Al-Kharj, Saudi Arabia</p>
 
@@ -27,10 +28,10 @@ Outside of code, I train as a competitive **50m freestyle swimmer** with the Sau
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages & Web** | [https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white] [https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black] [https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white] [https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white] |
-| **Backend & DB** | [https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white] [https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white] [https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white] |
-| **Systems & Security** | [https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black] [https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white] [https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white] |
-| **Hardware & IoT** | [https://img.shields.io/badge/Arduino_Uno-00979D?style=flat-square&logo=arduino&logoColor=white] [https://img.shields.io/badge/HC--SR04_•_RFID_•_Servos-0A101C?style=flat-square] |
+| **Languages & Web** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> |
+| **Backend & DB** | <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" /> |
+| **Systems & Security** | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /> <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP" /> |
+| **Hardware & IoT** | <img src="https://img.shields.io/badge/Arduino_Uno-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino Uno" /> <img src="https://img.shields.io/badge/HC--SR04_%E2%80%A2_RFID_%E2%80%A2_Servos-0A101C?style=flat-square" alt="Sensors" /> |
 
 ## Selected Projects & Experience
 
