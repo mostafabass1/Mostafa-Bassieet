@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1024" height="853" alt="image" src="https://github.com/user-attachments/assets/f27f048a-e01d-44b7-9737-d34e60ed3999" />
+  <img width="220" alt="image" src="https://github.com/user-attachments/assets/f27f048a-e01d-44b7-9737-d34e60ed3999" />
   <h1>Mostafa Bassieet</h1>
   <p dir="rtl"><strong>مصطفى أحمد بسيط</strong></p>
   <p><strong>Full-Stack Developer • Hardware Tinkerer • Aspiring CISO</strong></p>
