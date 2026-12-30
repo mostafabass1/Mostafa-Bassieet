@@ -12,9 +12,6 @@
     <a href="https://github.com/mostafabass1">
       <img src="https://img.shields.io/badge/GitHub-mostafabass1-0A101C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="mailto:mostafabasssieet422@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-00FF9D?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
-    </a>
   </p>
 </div>
 
