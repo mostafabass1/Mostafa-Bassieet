@@ -56,5 +56,4 @@ Outside of code, I train as a competitive **50m freestyle swimmer** with the Sau
 | :--- | :--- |
 | **Live Portfolio** | [mostafa-bassieet-five.vercel.app](https://mostafa-bassieet-five.vercel.app) |
 | **GitHub** | [github.com/mostafabass1](https://github.com/mostafabass1) |
-| **Email** | [mostafabasssieet422@gmail.com](mailto:mostafabasssieet422@gmail.com) |
-| **Phone / WhatsApp** | [+966 50 510 2325](https://wa.me/966505102325) |
+| **Email** | *Available via GitHub / public email coming soon* |
